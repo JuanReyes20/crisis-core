@@ -2,6 +2,8 @@
 
 Simulador médico táctico para el navegador. Carlos sufre un infarto y la evacuación tarda 4:28: tienes que mantenerlo con vida dando órdenes con botones o por escrito.
 
+**[Jugar en el navegador](https://juanreyes20.github.io/crisis-core/)**
+
 > Es un juego con medicina simplificada. No sirve como formación ni como consejo médico.
 
 ## Cómo se juega
